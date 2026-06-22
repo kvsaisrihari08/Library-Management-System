@@ -1,0 +1,6 @@
+978-0596009205,Head First Java,Kathy Sierra,true
+962-0-23-612890-2,Complete Core Java Tutorial,Chandra Kailash,true
+978-0201633610,Design Patterns,Gang of Four,true
+978-0137081073,The Clean Coder,Robert C. Martin,true
+978-0134685991,Effective Java,Joshua Bloch,true
+978-0132350884,Clean Code,Robert C. Martin,true
